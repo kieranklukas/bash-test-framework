@@ -2,6 +2,11 @@
 
 a lightweight testing framework for bash scripts that i originally built for my c++ class
 
+<img src="https://vhs.charm.sh/vhs-6KzhmfdistpBbJwwlB4dzX.gif" alt="Made with VHS">
+<a href="https://vhs.charm.sh">
+  <img src="https://stuff.charm.sh/vhs/badge.svg">
+</a>
+
 ## quick start
 
 ```bash
